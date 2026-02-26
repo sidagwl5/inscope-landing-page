@@ -11,7 +11,7 @@ import Footer from "../sections/Footer";
 
 export default function Home() {
   return (
-    <div className="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+    <div className="relative flex min-h-screen w-full flex-col overflow-x-clip">
       <div className="layout-container flex h-full grow flex-col">
         <Header />
         <main className="flex-1">

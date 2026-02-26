@@ -2,7 +2,7 @@ import React from "react";
 
 const Header = () => {
   return (
-    <header className="flex items-center justify-between px-6 py-4 lg:px-20 border-b border-white/5 sticky top-0 bg-background-dark/80 backdrop-blur-md z-50">
+    <header className="flex items-center gap-4 justify-between px-6 py-4 lg:px-8 max-w-5xl mx-auto mt-6 border border-white/10 rounded-2xl sticky top-6 bg-background-dark/80 backdrop-blur-sm z-50">
       <div className="flex items-center gap-2">
         <div className="size-6 text-primary">
           <svg
@@ -20,6 +20,10 @@ const Header = () => {
           System
         </h2>
       </div>
+
+      {/* Divider 1 */}
+      <div className="hidden md:block w-px h-6 bg-white/10" />
+
       <nav className="hidden md:flex items-center gap-10">
         <a
           className="text-slate-400 hover:text-white text-sm font-medium transition-colors"
@@ -46,8 +50,12 @@ const Header = () => {
           Enterprise
         </a>
       </nav>
+
+      {/* Divider 2 */}
+      <div className="hidden md:block w-px h-6 bg-white/10" />
+
       <div className="flex items-center gap-4">
-        <button className="text-slate-400 hover:text-white text-sm font-medium px-4 py-2">
+        <button className="text-slate-400 hover:text-white text-sm font-medium px-2 py-2">
           Log in
         </button>
         <button className="bg-primary hover:bg-primary/90 text-white text-sm font-bold px-5 py-2 rounded transition-all font-display">
