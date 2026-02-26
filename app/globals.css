@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary: #00bfff;
+  --color-primary: #1d4ed8; /* Dark Blue */
   --color-background-light: #f6f6f8;
   --color-background-dark: #0a0a0c;
   --color-accent: #ffffff;
@@ -29,7 +29,7 @@
 
 @layer utilities {
   .glow-subtle {
-    box-shadow: 0 0 15px rgba(0, 191, 255, 0.15);
+    box-shadow: 0 0 15px rgba(29, 78, 216, 0.15); /* Dark Blue */
   }
   .thin-border {
     border: 1px solid rgba(255, 255, 255, 0.1);
@@ -52,8 +52,8 @@
   .neural-bg {
     background-image: radial-gradient(
       circle at 50% 50%,
-      rgba(0, 191, 255, 0.1) 0%,
-      transparent 70%
+      rgba(29, 78, 216, 0.15) 0%,
+      /* Dark Blue */ transparent 70%
     );
   }
   .mask-fade {
@@ -79,8 +79,8 @@
     background: linear-gradient(
       to right,
       transparent,
-      rgba(0, 191, 255, 0.35) 50%,
-      transparent
+      rgba(29, 78, 216, 0.5) 50%,
+      /* Dark Blue */ transparent
     );
   }
   .high-impact-heading {
