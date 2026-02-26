@@ -1,6 +1,11 @@
-import React from "react";
+"use client";
+
+import React, { useState } from "react";
+import { motion, AnimatePresence } from "framer-motion";
 
 const FAQ = () => {
+  const [openIndex, setOpenIndex] = useState<number | null>(null);
+
   const faqs = [
     {
       question: "How does the AI agent integrate with my existing workflow?",
@@ -19,6 +24,10 @@ const FAQ = () => {
     },
   ];
 
+  const toggleFaq = (index: number) => {
+    setOpenIndex(openIndex === index ? null : index);
+  };
+
   return (
     <section className="py-24 lg:py-32 px-6 lg:px-20 bg-background-dark">
       <div className="max-w-7xl mx-auto">
@@ -31,29 +40,54 @@ const FAQ = () => {
           </h3>
         </div>
         <div className="flex flex-col gap-4 max-w-3xl mx-auto">
-          {faqs.map((faq, idx) => (
-            <details
-              key={idx}
-              className="group bg-surface/30 rounded-xl border border-white/5 overflow-hidden transition-all duration-300 hover:border-primary/20"
-            >
-              <summary className="flex items-center justify-between p-6 cursor-pointer select-none">
-                <span className="text-white font-semibold font-sans">
-                  {faq.question}
-                </span>
-                <div className="flex items-center justify-center text-primary/60">
-                  <span className="material-symbols-outlined icon-plus text-2xl">
-                    add
+          {faqs.map((faq, idx) => {
+            const isOpen = openIndex === idx;
+
+            return (
+              <div
+                key={idx}
+                className={`group bg-surface/30 rounded-xl border overflow-hidden transition-all duration-300 ${
+                  isOpen
+                    ? "border-primary/50"
+                    : "border-white/5 hover:border-primary/20"
+                }`}
+              >
+                <button
+                  onClick={() => toggleFaq(idx)}
+                  className="w-full flex items-center justify-between p-6 cursor-pointer text-left select-none focus:outline-none"
+                >
+                  <span
+                    className={`font-semibold font-sans transition-colors ${isOpen ? "text-primary" : "text-white"}`}
+                  >
+                    {faq.question}
                   </span>
-                  <span className="material-symbols-outlined icon-minus text-2xl">
-                    remove
-                  </span>
-                </div>
-              </summary>
-              <div className="px-6 pb-6 text-slate-400 font-normal leading-relaxed font-sans">
-                {faq.answer}
+                  <div className="flex items-center justify-center text-primary/60 ml-4 shrink-0">
+                    <motion.span
+                      animate={{ rotate: isOpen ? 180 : 0 }}
+                      transition={{ duration: 0.3, ease: "easeInOut" }}
+                      className="material-symbols-outlined text-2xl"
+                    >
+                      {isOpen ? "remove" : "add"}
+                    </motion.span>
+                  </div>
+                </button>
+                <AnimatePresence initial={false}>
+                  {isOpen && (
+                    <motion.div
+                      initial={{ height: 0, opacity: 0 }}
+                      animate={{ height: "auto", opacity: 1 }}
+                      exit={{ height: 0, opacity: 0 }}
+                      transition={{ duration: 0.3, ease: "easeInOut" }}
+                    >
+                      <div className="px-6 pb-6 text-slate-400 font-normal leading-relaxed font-sans">
+                        {faq.answer}
+                      </div>
+                    </motion.div>
+                  )}
+                </AnimatePresence>
               </div>
-            </details>
-          ))}
+            );
+          })}
         </div>
         <div className="mt-10 text-center">
           <p className="text-slate-500 text-sm font-sans flex items-center justify-center gap-1.5">
