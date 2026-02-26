@@ -4,9 +4,14 @@ const CTA = () => {
   return (
     <section className="py-24 lg:py-32 px-6 lg:px-20 text-center">
       <div className="max-w-7xl mx-auto flex flex-col gap-8">
-        <h2 className="text-white high-impact-heading text-4xl lg:text-5xl leading-tight max-w-4xl mx-auto">
-          Ready to evolve?
-        </h2>
+        <div className="flex flex-col gap-4 text-center relative z-10">
+          <h2 className="text-primary font-bold tracking-[0.3em] uppercase text-sm font-sans">
+            GET STARTED
+          </h2>
+          <h3 className="text-white high-impact-heading text-4xl lg:text-5xl leading-tight max-w-4xl mx-auto">
+            Ready to evolve?
+          </h3>
+        </div>
         <p className="text-slate-400 text-lg lg:text-xl font-normal font-sans max-w-2xl mx-auto">
           Join the top 1% of product teams building with System.
         </p>

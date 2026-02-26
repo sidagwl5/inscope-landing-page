@@ -73,13 +73,18 @@ const Testimonials = () => {
 
   return (
     <section className="py-24 lg:py-32 px-6 lg:px-20 bg-background-dark relative overflow-hidden">
-      <div className="max-w-7xl mx-auto flex flex-col items-center text-center gap-12 relative z-10 w-full relative">
-        <span className="text-primary font-bold tracking-[0.3em] uppercase font-sans">
-          TESTIMONIALS
-        </span>
+      <div className="max-w-7xl mx-auto relative z-10 w-full">
+        <div className="flex flex-col gap-4 text-center mb-20 z-10 w-full relative">
+          <h2 className="text-primary font-bold tracking-[0.3em] uppercase text-sm font-sans">
+            TESTIMONIALS
+          </h2>
+          <h3 className="text-white high-impact-heading text-4xl lg:text-5xl leading-[1.1] max-w-3xl mx-auto">
+            Don&apos;t just take our word for it.
+          </h3>
+        </div>
 
         {/* Carousel Container */}
-        <div className="relative w-full max-w-4xl mx-auto flex items-center justify-center min-h-[400px] md:min-h-[300px]">
+        <div className="relative w-full max-w-4xl mx-auto flex flex-col items-center justify-center min-h-[400px] md:min-h-[300px]">
           {/* Navigation Arrows */}
           <button
             className="absolute left-0 md:-left-12 z-20 text-white/50 hover:text-white transition-colors bg-white/5 hover:bg-white/10 size-12 flex items-center justify-center rounded-full backdrop-blur-sm border border-white/10 hidden md:flex"
@@ -127,11 +132,11 @@ const Testimonials = () => {
                 }}
                 className="absolute w-full flex flex-col items-center gap-8 cursor-grab active:cursor-grabbing px-4 md:px-12"
               >
-                <h2 className="text-white font-display text-2xl md:text-3xl lg:text-4xl font-medium leading-[1.3] max-w-4xl mx-auto italic">
+                <h2 className="text-white text-center font-display text-xl md:text-2xl font-medium leading-[1.4] max-w-2xl mx-auto">
                   &quot;{activeTestimonial.quote}&quot;
                 </h2>
 
-                <div className="flex flex-col items-center gap-4 mt-4">
+                <div className="flex flex-col items-center gap-4 mt-6">
                   <div className="relative group">
                     <img
                       alt={activeTestimonial.name}
@@ -155,7 +160,7 @@ const Testimonials = () => {
         </div>
 
         {/* Pagination Dots */}
-        <div className="flex items-center gap-3 mt-8">
+        <div className="flex items-center justify-center gap-3 mt-16 md:mt-24">
           {testimonials.map((_, index) => (
             <button
               key={index}

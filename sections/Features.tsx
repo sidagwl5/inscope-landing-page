@@ -16,9 +16,14 @@ const Features = () => {
             </div>
           </div>
           <div className="order-1 lg:order-2 flex flex-col gap-6">
-            <h3 className="text-white high-impact-heading text-4xl lg:text-5xl leading-[1.1]">
-              Master the flow of information.
-            </h3>
+            <div className="flex flex-col gap-4">
+              <h2 className="text-primary font-bold tracking-[0.3em] uppercase text-sm font-sans">
+                CORE CAPABILITIES
+              </h2>
+              <h3 className="text-white high-impact-heading text-4xl lg:text-5xl leading-[1.1]">
+                Master the flow of information.
+              </h3>
+            </div>
             <p className="text-slate-400 text-lg font-normal leading-relaxed font-sans">
               Linearity is the enemy of progress. Our system uses
               multi-dimensional graphs to map dependencies, ensuring your team

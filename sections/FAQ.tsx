@@ -22,10 +22,13 @@ const FAQ = () => {
   return (
     <section className="py-24 lg:py-32 px-6 lg:px-20 bg-background-dark">
       <div className="max-w-7xl mx-auto">
-        <div className="mb-20">
-          <h2 className="text-white text-3xl lg:text-4xl font-bold font-display text-center">
-            Frequently asked questions
+        <div className="flex flex-col gap-4 mb-20 text-center relative z-10">
+          <h2 className="text-primary font-bold tracking-[0.3em] uppercase text-sm font-sans">
+            SUPPORT & INQUIRIES
           </h2>
+          <h3 className="text-white high-impact-heading text-4xl lg:text-5xl leading-[1.1] max-w-3xl mx-auto">
+            Frequently asked questions
+          </h3>
         </div>
         <div className="flex flex-col gap-4 max-w-3xl mx-auto">
           {faqs.map((faq, idx) => (
