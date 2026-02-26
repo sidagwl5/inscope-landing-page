@@ -3,6 +3,7 @@
 import React from "react";
 import Image from "next/image";
 import { motion, useScroll, useTransform } from "framer-motion";
+import MeteorShower from "../components/MeteorShower";
 
 const Hero = () => {
   const { scrollY } = useScroll();
@@ -27,14 +28,18 @@ const Hero = () => {
       y: 0,
       transition: {
         duration: 0.8,
-        ease: [0.16, 1, 0.3, 1],
+        ease: [0.16, 1, 0.3, 1] as [number, number, number, number],
       },
     },
   };
 
   return (
-    <section className="py-24 lg:py-32 px-6 lg:px-20 overflow-hidden">
-      <div className="max-w-7xl mx-auto flex flex-col items-center gap-16">
+    <section className="py-24 lg:py-32 px-6 lg:px-20 overflow-hidden relative">
+      <MeteorShower />
+      {/* Top subtle fade gradient to blend with header */}
+      <div className="absolute top-0 inset-x-0 h-32 bg-gradient-to-b from-background-dark to-transparent z-10 pointer-events-none"></div>
+
+      <div className="max-w-7xl mx-auto flex flex-col items-center gap-16 relative z-10">
         <motion.div
           className="w-full flex flex-col items-center text-center gap-8"
           variants={containerVariants}
