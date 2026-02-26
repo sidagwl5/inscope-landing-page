@@ -2,7 +2,7 @@ import React from "react";
 
 const Features = () => {
   return (
-    <section className="py-24 lg:py-32 px-6 lg:px-20">
+    <section className="py-16 lg:py-32 px-6 lg:px-20">
       <div className="max-w-7xl mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
           <div className="order-2 lg:order-1">
@@ -20,7 +20,7 @@ const Features = () => {
               <h2 className="text-primary font-bold tracking-[0.3em] uppercase text-sm font-sans">
                 CORE CAPABILITIES
               </h2>
-              <h3 className="text-white high-impact-heading text-4xl lg:text-5xl leading-[1.1]">
+              <h3 className="text-white high-impact-heading text-3xl md:text-4xl lg:text-5xl leading-[1.1]">
                 Master the flow of information.
               </h3>
             </div>

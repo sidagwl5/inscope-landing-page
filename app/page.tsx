@@ -18,13 +18,13 @@ export default function Home() {
           <Hero />
           <div className="section-divider"></div>
           <Logos />
-          <div className="section-divider divider-primary"></div>
+          <div className="section-divider"></div>
           <Methodology />
           <div className="section-divider"></div>
           <Playground />
           <div className="section-divider"></div>
           <Features />
-          <div className="section-divider divider-primary"></div>
+          <div className="section-divider"></div>
           <Testimonials />
           <div className="section-divider"></div>
           <FAQ />

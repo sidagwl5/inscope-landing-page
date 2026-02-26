@@ -1,14 +1,12 @@
-import React from "react";
-
 const CTA = () => {
   return (
-    <section className="py-24 lg:py-32 px-6 lg:px-20 text-center">
-      <div className="max-w-7xl mx-auto flex flex-col gap-8">
+    <section className="py-16 lg:py-32 px-6 lg:px-20 bg-background-dark text-center">
+      <div className="max-w-7xl mx-auto flex flex-col gap-6 md:gap-8">
         <div className="flex flex-col gap-4 text-center relative z-10">
           <h2 className="text-primary font-bold tracking-[0.3em] uppercase text-sm font-sans">
             GET STARTED
           </h2>
-          <h3 className="text-white high-impact-heading text-4xl lg:text-5xl leading-tight max-w-4xl mx-auto">
+          <h3 className="text-white high-impact-heading text-3xl md:text-4xl lg:text-5xl leading-tight max-w-4xl mx-auto">
             Ready to evolve?
           </h3>
         </div>

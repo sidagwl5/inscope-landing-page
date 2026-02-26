@@ -29,13 +29,13 @@ const FAQ = () => {
   };
 
   return (
-    <section className="py-24 lg:py-32 px-6 lg:px-20 bg-background-dark">
+    <section className="py-16 lg:py-32 px-6 lg:px-20 bg-background-dark">
       <div className="max-w-7xl mx-auto">
-        <div className="flex flex-col gap-4 mb-20 text-center relative z-10">
+        <div className="flex flex-col gap-4 mb-10 md:mb-20 text-center relative z-10">
           <h2 className="text-primary font-bold tracking-[0.3em] uppercase text-sm font-sans">
             SUPPORT & INQUIRIES
           </h2>
-          <h3 className="text-white high-impact-heading text-4xl lg:text-5xl leading-[1.1] max-w-3xl mx-auto">
+          <h3 className="text-white high-impact-heading text-3xl md:text-4xl lg:text-5xl leading-[1.1] max-w-3xl mx-auto">
             Frequently asked questions
           </h3>
         </div>
@@ -54,10 +54,10 @@ const FAQ = () => {
               >
                 <button
                   onClick={() => toggleFaq(idx)}
-                  className="w-full flex items-center justify-between p-6 cursor-pointer text-left select-none focus:outline-none"
+                  className="w-full flex items-center justify-between p-4 md:p-6 cursor-pointer text-left select-none focus:outline-none"
                 >
                   <span
-                    className={`font-semibold font-sans transition-colors ${isOpen ? "text-primary" : "text-white"}`}
+                    className={`font-semibold font-sans transition-colors text-sm md:text-base ${isOpen ? "text-primary" : "text-white"}`}
                   >
                     {faq.question}
                   </span>
@@ -79,7 +79,7 @@ const FAQ = () => {
                       exit={{ height: 0, opacity: 0 }}
                       transition={{ duration: 0.3, ease: "easeInOut" }}
                     >
-                      <div className="px-6 pb-6 text-slate-400 font-normal leading-relaxed font-sans">
+                      <div className="px-4 md:px-6 pb-4 md:pb-6 text-slate-400 font-normal leading-relaxed font-sans text-sm md:text-base">
                         {faq.answer}
                       </div>
                     </motion.div>

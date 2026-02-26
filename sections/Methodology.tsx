@@ -516,13 +516,13 @@ const KeyboardSVG = () => {
 
 const Methodology = () => {
   return (
-    <section className="py-24 lg:py-32 px-6 lg:px-20 bg-background-dark">
+    <section className="py-16 lg:py-32 px-6 lg:px-20 bg-background-dark">
       <div className="max-w-7xl mx-auto">
         <div className="flex flex-col gap-4 mb-20 text-center relative z-10">
           <h2 className="text-primary font-bold tracking-widest uppercase text-sm font-sans">
             THE METHODOLOGY
           </h2>
-          <h3 className="text-white high-impact-heading text-4xl lg:text-5xl leading-[1.1] max-w-3xl mx-auto">
+          <h3 className="text-white high-impact-heading text-3xl md:text-4xl lg:text-5xl leading-[1.1] max-w-3xl mx-auto">
             Engineered for focus. Built for absolute precision.
           </h3>
         </div>
@@ -532,7 +532,7 @@ const Methodology = () => {
           <div className="bento-card md:col-span-2 md:row-span-2 relative overflow-hidden bg-[#05050A]">
             <RoadmappingSVG />
             <div className="absolute inset-0 bg-gradient-to-t from-[#05050A] via-[#05050A]/20 to-transparent pointer-events-none z-0"></div>
-            <div className="relative h-full p-8 lg:p-12 flex flex-col justify-end z-10">
+            <div className="relative h-full p-6 lg:p-12 flex flex-col justify-end z-10">
               <h4 className="text-white high-impact-heading text-2xl mb-2">
                 Built for purpose
               </h4>
@@ -577,7 +577,7 @@ const Methodology = () => {
             <KeyboardSVG />
             <div className="absolute inset-0 bg-gradient-to-t from-[#05050A] via-[#05050A]/60 to-[#05050A]/10 pointer-events-none z-0"></div>
             <div className="absolute inset-0 bg-gradient-to-r from-[#05050A] via-transparent to-[#05050A] pointer-events-none z-0"></div>
-            <div className="relative h-full p-8 lg:p-12 flex flex-col justify-center max-w-2xl z-10">
+            <div className="relative h-full p-6 lg:p-12 flex flex-col justify-center max-w-2xl z-10">
               <h4 className="text-white high-impact-heading text-2xl mb-2">
                 Keyboard native interface
               </h4>

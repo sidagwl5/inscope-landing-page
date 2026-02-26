@@ -2,13 +2,13 @@ import React from "react";
 
 const Playground = () => {
   return (
-    <section className="py-24 lg:py-32 px-6 lg:px-20 bg-background-dark">
+    <section className="py-16 lg:py-32 px-6 lg:px-20 bg-background-dark">
       <div className="max-w-7xl mx-auto">
         <div className="flex flex-col gap-4 mb-20 text-center">
           <h2 className="text-primary font-bold tracking-widest uppercase text-sm font-sans">
             EXPERIENCE THE AGENT ENGINE
           </h2>
-          <h3 className="text-white high-impact-heading text-4xl lg:text-5xl leading-[1.1] max-w-3xl mx-auto">
+          <h3 className="text-white high-impact-heading text-3xl md:text-4xl lg:text-5xl leading-[1.1] max-w-3xl mx-auto">
             Playground with Visual Task Contrast
           </h3>
         </div>

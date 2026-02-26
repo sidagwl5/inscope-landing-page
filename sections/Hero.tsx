@@ -34,7 +34,7 @@ const Hero = () => {
   };
 
   return (
-    <section className="py-24 lg:py-32 px-6 lg:px-20 overflow-hidden relative">
+    <section className="py-16 lg:py-32 px-6 lg:px-20 overflow-hidden relative">
       <MeteorShower />
       {/* Top subtle fade gradient to blend with header */}
       <div className="absolute top-0 inset-x-0 h-32 bg-gradient-to-b from-background-dark to-transparent z-10 pointer-events-none"></div>
@@ -58,7 +58,7 @@ const Hero = () => {
           </motion.div>
           <motion.h1
             variants={itemVariants}
-            className="text-white high-impact-heading text-5xl lg:text-7xl leading-[1.05] max-w-5xl"
+            className="text-white high-impact-heading text-4xl md:text-5xl lg:text-7xl leading-[1.05] max-w-5xl"
           >
             The product development system for teams and agents
           </motion.h1>
