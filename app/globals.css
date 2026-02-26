@@ -1,26 +1,119 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-primary: #00bfff;
+  --color-background-light: #f6f6f8;
+  --color-background-dark: #0a0a0c;
+  --color-accent: #ffffff;
+  --color-surface: #16161a;
+
+  --font-sans: "Inter", sans-serif;
+  --font-display: "Plus Jakarta Sans", sans-serif;
+
+  --radius-default: 0.25rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+  --radius-full: 9999px;
+
+  --animate-marquee: marquee 40s linear infinite;
+
+  @keyframes marquee {
+    0% {
+      transform: translateX(0%);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer utilities {
+  .glow-subtle {
+    box-shadow: 0 0 15px rgba(0, 191, 255, 0.15);
+  }
+  .thin-border {
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  .glass-card {
+    background: rgba(22, 22, 26, 0.6);
+    backdrop-filter: blur(10px);
+  }
+  .dashboard-grid {
+    background-image: radial-gradient(
+      circle at 2px 2px,
+      rgba(255, 255, 255, 0.05) 1px,
+      transparent 0
+    );
+    background-size: 24px 24px;
+  }
+  .bento-card {
+    @apply relative overflow-hidden rounded-2xl border border-white/5 bg-surface/40 hover:border-primary/40 transition-all duration-500;
+  }
+  .neural-bg {
+    background-image: radial-gradient(
+      circle at 50% 50%,
+      rgba(0, 191, 255, 0.1) 0%,
+      transparent 70%
+    );
+  }
+  .mask-fade {
+    mask-image: linear-gradient(
+      to right,
+      transparent,
+      black 15%,
+      black 85%,
+      transparent
+    );
+  }
+  .section-divider {
+    height: 1px;
+    width: 100%;
+    background: linear-gradient(
+      to right,
+      transparent,
+      rgba(148, 163, 184, 0.3) 50%,
+      transparent
+    );
+  }
+  .divider-primary {
+    background: linear-gradient(
+      to right,
+      transparent,
+      rgba(0, 191, 255, 0.35) 50%,
+      transparent
+    );
+  }
+  .high-impact-heading {
+    @apply font-display font-bold tracking-tight;
+  }
+  .aspect-4-3 {
+    aspect-ratio: 4 / 3;
+  }
+  .playground-scroll::-webkit-scrollbar {
+    width: 4px;
+  }
+  .playground-scroll::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .playground-scroll::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 2px;
   }
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  @apply bg-background-dark font-sans text-slate-100 antialiased;
+}
+
+details > summary {
+  list-style: none;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
+details[open] summary .icon-plus {
+  display: none;
+}
+details:not([open]) summary .icon-minus {
+  display: none;
 }
