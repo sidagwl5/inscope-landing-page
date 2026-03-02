@@ -145,7 +145,7 @@ const RoadmappingSVG = () => {
 
       {/* Floating Top Plate */}
       <motion.g
-        animate={{ y: [0, -8, 0] }}
+        animate={{ y: [0, -15, 0] }}
         transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
       >
         <IsometricBox
@@ -178,8 +178,8 @@ const RoadmappingSVG = () => {
               y2={ly}
               stroke={colors[i % colors.length]}
               strokeWidth="1"
-              opacity={0.8}
-              animate={{ x: [-20, 0, -20] }}
+              opacity={1}
+              animate={{ x: [-35, 0, -35] }}
               transition={{
                 duration: 3 + i * 0.5,
                 repeat: Infinity,
@@ -203,7 +203,7 @@ const VelocitySVG = () => {
       <g transform="translate(0, 0)">
         {/* Box 1: Active, Light Blue */}
         <motion.g
-          animate={{ y: [0, -6, 0] }}
+          animate={{ y: [0, -12, 0] }}
           transition={{
             duration: 4,
             repeat: Infinity,
@@ -225,7 +225,7 @@ const VelocitySVG = () => {
 
         {/* Box 2: Active, Teal */}
         <motion.g
-          animate={{ y: [0, -4, 0] }}
+          animate={{ y: [0, -10, 0] }}
           transition={{
             duration: 4.5,
             repeat: Infinity,
@@ -247,7 +247,7 @@ const VelocitySVG = () => {
 
         {/* Box 3: Active, Primary Cyan */}
         <motion.g
-          animate={{ y: [0, 4, 0] }}
+          animate={{ y: [0, 10, 0] }}
           transition={{
             duration: 5,
             repeat: Infinity,
@@ -270,7 +270,7 @@ const VelocitySVG = () => {
 
         {/* Box 4: Active, Deep Blue */}
         <motion.g
-          animate={{ y: [0, 5, 0] }}
+          animate={{ y: [0, 12, 0] }}
           transition={{
             duration: 5.5,
             repeat: Infinity,
@@ -316,8 +316,8 @@ const VerticalPane = ({ cx, cy, w, h, height, delay = 0 }: any) => (
       strokeLinejoin="round"
     />
     <motion.g
-      animate={{ y: [0, -5, 0], opacity: [0.5, 1, 0.5] }}
-      transition={{ duration: 4, repeat: Infinity }}
+      animate={{ y: [0, -10, 0], opacity: [0.6, 1, 0.6] }}
+      transition={{ duration: 3, repeat: Infinity }}
     >
       {/* Multi-colored drawing lines */}
       <line
@@ -389,7 +389,7 @@ const DeveloperSVG = () => {
           return (
             <motion.g
               key={stepIndex}
-              animate={{ y: [0, -2, 0] }}
+              animate={{ y: [0, -6, 0] }}
               transition={{
                 duration: 4,
                 delay: stepIndex * 0.2,
@@ -443,7 +443,7 @@ const KeyboardSVG = () => {
         keys.push(
           <motion.g
             key={`cmd-${u}-${v}`}
-            animate={{ y: [-5, -12, -5] }}
+            animate={{ y: [-5, -20, -5] }}
             transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
           >
             <IsometricBox
@@ -468,7 +468,7 @@ const KeyboardSVG = () => {
       } else {
         // random movement and scattered colors
         const delayStr = Math.abs(u) + Math.abs(v);
-        const yMove = (u * v) % 2 === 0 ? -4 : 4;
+        const yMove = (u * v) % 2 === 0 ? -10 : 10;
 
         // Randomly make some adjacent keys active with variant colors
         const randColorIndex = (u * 3 + v * 7 + 10) % colors.length;
@@ -482,7 +482,7 @@ const KeyboardSVG = () => {
             key={`${u}-${v}`}
             animate={{ y: [0, yMove, 0] }}
             transition={{
-              duration: 3 + delayStr,
+              duration: 2 + delayStr * 0.5,
               repeat: Infinity,
               ease: "easeInOut",
             }}
