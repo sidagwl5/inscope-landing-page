@@ -85,7 +85,7 @@ const Testimonials = () => {
         </div>
 
         {/* Carousel Container */}
-        <div className="relative w-full max-w-4xl mx-auto flex flex-col items-center justify-center min-h-[300px] md:min-h-[400px]">
+        <div className="relative w-full max-w-4xl mx-auto flex flex-col items-center justify-center min-h-[300px] md:min-h-[350px]">
           {/* Navigation Arrows */}
           <button
             className="absolute left-0 md:-left-12 z-20 text-white/50 hover:text-white transition-colors bg-white/5 hover:bg-white/10 size-12 flex items-center justify-center rounded-full backdrop-blur-sm border border-white/10 hidden md:flex"

@@ -505,7 +505,7 @@ const KeyboardSVG = () => {
 
   return (
     <svg
-      className="absolute inset-0 w-full h-full pointer-events-none opacity-80 origin-top scale-[0.6] md:scale-100 md:origin-center -translate-y-4 md:translate-y-0"
+      className="absolute inset-0 w-full h-full pointer-events-none opacity-80 origin-top scale-[0.6] md:scale-100 md:origin-center -translate-y-4 md:translate-y-0 md:translate-x-32 lg:translate-x-64"
       viewBox="0 0 1200 300"
       preserveAspectRatio="xMidYMid slice"
     >

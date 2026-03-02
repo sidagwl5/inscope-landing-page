@@ -24,19 +24,19 @@ const ProgressiveBlur = () => {
       className="fixed bottom-0 inset-x-0 h-48 pointer-events-none z-50 transition-opacity duration-100"
       style={{ opacity }}
     >
-      {/* Base gradient for darkening */}
-      <div className="absolute inset-0 bg-gradient-to-t from-background-dark/95 via-background-dark/50 to-transparent"></div>
+      {/* Base gradient for darkening - adjusted to start transparent and fade in later */}
+      <div className="absolute inset-0 bg-gradient-to-b from-transparent via-background-dark/30 to-background-dark/95"></div>
 
       {/* 
         Progressive blur layers. 
         Crucial technique: masks must overlap exactly to smoothly transition the blur intensity. 
-        We use sharp transitions in the masks (e.g. transparent 20%, black 20%) to create
-        distinct zones of blur that blend via the underlying layers.
+        To avoid a hard line at the top, we ensure the very first blur layer starts completely transparent
+        and only begins masking in deeper into the container.
       */}
-      <div className="absolute inset-0 backdrop-blur-[2px] [mask-image:linear-gradient(to_bottom,transparent_0%,black_30%,black_100%)] [-webkit-mask-image:linear-gradient(to_bottom,transparent_0%,black_30%,black_100%)]"></div>
-      <div className="absolute inset-0 backdrop-blur-[4px] [mask-image:linear-gradient(to_bottom,transparent_30%,black_55%,black_100%)] [-webkit-mask-image:linear-gradient(to_bottom,transparent_30%,black_55%,black_100%)]"></div>
-      <div className="absolute inset-0 backdrop-blur-[8px] [mask-image:linear-gradient(to_bottom,transparent_55%,black_80%,black_100%)] [-webkit-mask-image:linear-gradient(to_bottom,transparent_55%,black_80%,black_100%)]"></div>
-      <div className="absolute inset-0 backdrop-blur-[16px] [mask-image:linear-gradient(to_bottom,transparent_80%,black_100%)] [-webkit-mask-image:linear-gradient(to_bottom,transparent_80%,black_100%)]"></div>
+      <div className="absolute inset-0 backdrop-blur-[2px] [mask-image:linear-gradient(to_bottom,transparent_0%,transparent_15%,black_35%,black_100%)] [-webkit-mask-image:linear-gradient(to_bottom,transparent_0%,transparent_15%,black_35%,black_100%)]"></div>
+      <div className="absolute inset-0 backdrop-blur-[4px] [mask-image:linear-gradient(to_bottom,transparent_35%,black_60%,black_100%)] [-webkit-mask-image:linear-gradient(to_bottom,transparent_35%,black_60%,black_100%)]"></div>
+      <div className="absolute inset-0 backdrop-blur-[8px] [mask-image:linear-gradient(to_bottom,transparent_60%,black_85%,black_100%)] [-webkit-mask-image:linear-gradient(to_bottom,transparent_60%,black_85%,black_100%)]"></div>
+      <div className="absolute inset-0 backdrop-blur-[16px] [mask-image:linear-gradient(to_bottom,transparent_85%,black_100%)] [-webkit-mask-image:linear-gradient(to_bottom,transparent_85%,black_100%)]"></div>
     </div>
   );
 };
