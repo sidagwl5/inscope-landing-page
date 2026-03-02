@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 
 const testimonials = [
   {
@@ -90,18 +91,14 @@ const Testimonials = () => {
             className="absolute left-0 md:-left-12 z-20 text-white/50 hover:text-white transition-colors bg-white/5 hover:bg-white/10 size-12 flex items-center justify-center rounded-full backdrop-blur-sm border border-white/10 hidden md:flex"
             onClick={() => paginate(-1)}
           >
-            <span className="material-symbols-outlined text-2xl m-0 leading-none">
-              chevron_left
-            </span>
+            <ChevronLeft className="size-6 m-0 leading-none" />
           </button>
 
           <button
             className="absolute right-0 md:-right-12 z-20 text-white/50 hover:text-white transition-colors bg-white/5 hover:bg-white/10 size-12 flex items-center justify-center rounded-full backdrop-blur-sm border border-white/10 hidden md:flex"
             onClick={() => paginate(1)}
           >
-            <span className="material-symbols-outlined text-2xl m-0 leading-none">
-              chevron_right
-            </span>
+            <ChevronRight className="size-6 m-0 leading-none" />
           </button>
 
           {/* Animated Content */}
@@ -181,18 +178,14 @@ const Testimonials = () => {
             className="text-white/50 hover:text-white transition-colors bg-white/5 size-10 flex items-center justify-center rounded-full"
             onClick={() => paginate(-1)}
           >
-            <span className="material-symbols-outlined text-xl m-0 leading-none">
-              chevron_left
-            </span>
+            <ChevronLeft className="size-5 m-0 leading-none" />
           </button>
 
           <button
             className="text-white/50 hover:text-white transition-colors bg-white/5 size-10 flex items-center justify-center rounded-full"
             onClick={() => paginate(1)}
           >
-            <span className="material-symbols-outlined text-xl m-0 leading-none">
-              chevron_right
-            </span>
+            <ChevronRight className="size-5 m-0 leading-none" />
           </button>
         </div>
       </div>

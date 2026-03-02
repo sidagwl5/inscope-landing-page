@@ -1,4 +1,5 @@
 import React from "react";
+import { Boxes } from "lucide-react";
 
 const Footer = () => {
   return (
@@ -8,17 +9,8 @@ const Footer = () => {
         {/* Brand/Logo Column */}
         <div className="flex flex-col gap-6 md:w-1/3">
           <div className="flex items-center gap-2">
-            <div className="size-5 text-primary">
-              <svg
-                fill="none"
-                viewBox="0 0 48 48"
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <path
-                  d="M4 4H17.3334V17.3334H30.6666V30.6666H44V44H4V4Z"
-                  fill="currentColor"
-                ></path>
-              </svg>
+            <div className="text-primary">
+              <Boxes className="size-5" />
             </div>
             <h2 className="text-white text-lg font-bold tracking-tighter uppercase font-display">
               System

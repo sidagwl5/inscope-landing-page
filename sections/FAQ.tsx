@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import { Plus, Minus, ChevronRight } from "lucide-react";
 
 const FAQ = () => {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
@@ -62,13 +63,16 @@ const FAQ = () => {
                     {faq.question}
                   </span>
                   <div className="flex items-center justify-center text-primary/60 ml-4 shrink-0">
-                    <motion.span
+                    <motion.div
                       animate={{ rotate: isOpen ? 180 : 0 }}
                       transition={{ duration: 0.3, ease: "easeInOut" }}
-                      className="material-symbols-outlined !text-[20px] md:!text-2xl"
                     >
-                      {isOpen ? "remove" : "add"}
-                    </motion.span>
+                      {isOpen ? (
+                        <Minus className="size-5 md:size-6" />
+                      ) : (
+                        <Plus className="size-5 md:size-6" />
+                      )}
+                    </motion.div>
                   </div>
                 </button>
                 <AnimatePresence initial={false}>
@@ -97,9 +101,7 @@ const FAQ = () => {
               href="#"
             >
               Contact support
-              <span className="material-symbols-outlined text-base transition-transform group-hover:translate-x-0.5">
-                chevron_right
-              </span>
+              <ChevronRight className="size-4 md:size-5 transition-transform group-hover:translate-x-0.5" />
             </a>
           </p>
         </div>

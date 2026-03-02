@@ -3,6 +3,7 @@
 import React from "react";
 import Image from "next/image";
 import { motion, useScroll, useTransform } from "framer-motion";
+import { ArrowRight } from "lucide-react";
 import MeteorShower from "../components/MeteorShower";
 import { useIsMobile } from "../app/hooks/use-is-mobile";
 
@@ -78,9 +79,7 @@ const Hero = () => {
           >
             <button className="bg-primary text-white text-sm md:text-base font-bold px-6 md:px-8 py-3 md:py-4 rounded-lg hover:bg-primary/90 transition-all flex items-center justify-center gap-2 tracking-wide font-display shadow-lg shadow-primary/20 w-full sm:w-auto">
               Initiate system
-              <span className="material-symbols-outlined text-sm">
-                arrow_forward
-              </span>
+              <ArrowRight className="size-4" />
             </button>
             <button className="bg-transparent border border-white/10 text-white text-sm md:text-base font-bold px-6 md:px-8 py-3 md:py-4 rounded-lg hover:bg-white/5 transition-all tracking-wide font-display w-full sm:w-auto text-center">
               View demo

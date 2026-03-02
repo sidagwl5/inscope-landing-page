@@ -1,4 +1,5 @@
 import React from "react";
+import { Check } from "lucide-react";
 
 const Features = () => {
   return (
@@ -30,9 +31,10 @@ const Features = () => {
               <ul className="flex flex-col gap-5 mt-4 font-sans max-w-md">
                 <li className="flex items-start gap-4">
                   <div className="flex-shrink-0 size-7 rounded-full bg-primary/20 flex items-center justify-center border border-primary/30 mt-0.5">
-                    <span className="material-symbols-outlined text-primary text-[14px]">
-                      check
-                    </span>
+                    <Check
+                      className="size-[14px] text-primary"
+                      strokeWidth={3}
+                    />
                   </div>
                   <span className="text-slate-200 font-medium leading-relaxed">
                     Real-time dependency mapping across all active repositories
@@ -40,9 +42,10 @@ const Features = () => {
                 </li>
                 <li className="flex items-start gap-4">
                   <div className="flex-shrink-0 size-7 rounded-full bg-primary/20 flex items-center justify-center border border-primary/30 mt-0.5">
-                    <span className="material-symbols-outlined text-primary text-[14px]">
-                      check
-                    </span>
+                    <Check
+                      className="size-[14px] text-primary"
+                      strokeWidth={3}
+                    />
                   </div>
                   <span className="text-slate-200 font-medium leading-relaxed">
                     Automated sprint balancing based on historical team velocity
@@ -50,9 +53,10 @@ const Features = () => {
                 </li>
                 <li className="flex items-start gap-4">
                   <div className="flex-shrink-0 size-7 rounded-full bg-primary/20 flex items-center justify-center border border-primary/30 mt-0.5">
-                    <span className="material-symbols-outlined text-primary text-[14px]">
-                      check
-                    </span>
+                    <Check
+                      className="size-[14px] text-primary"
+                      strokeWidth={3}
+                    />
                   </div>
                   <span className="text-slate-200 font-medium leading-relaxed">
                     Git-native integration flows with instant rollback support

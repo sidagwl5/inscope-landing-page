@@ -2,6 +2,14 @@
 
 import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import {
+  Sparkles,
+  Network,
+  Gauge,
+  Terminal,
+  Loader2,
+  CheckCircle2,
+} from "lucide-react";
 
 type TaskStatus = "backlog" | "processing" | "done";
 
@@ -127,9 +135,7 @@ const Playground = () => {
                     : "bg-white/5 border-white/10 hover:border-primary/50 hover:bg-primary/5"
                 } ${activeActionId && activeActionId !== "scan_dupes" ? "opacity-50 cursor-not-allowed" : ""}`}
               >
-                <span className="material-symbols-outlined text-primary text-xl">
-                  auto_awesome
-                </span>
+                <Sparkles className="text-primary size-5" />
                 <span
                   className={`text-sm font-medium font-sans ${activeActionId === "scan_dupes" ? "text-white" : "text-slate-300 group-hover:text-white"}`}
                 >
@@ -152,9 +158,7 @@ const Playground = () => {
                     : "bg-white/5 border-white/10 hover:border-primary/50 hover:bg-primary/5"
                 } ${activeActionId && activeActionId !== "map_infra" ? "opacity-50 cursor-not-allowed" : ""}`}
               >
-                <span className="material-symbols-outlined text-primary text-xl">
-                  account_tree
-                </span>
+                <Network className="text-primary size-5" />
                 <span
                   className={`text-sm font-medium font-sans ${activeActionId === "map_infra" ? "text-white" : "text-slate-300 group-hover:text-white"}`}
                 >
@@ -177,9 +181,7 @@ const Playground = () => {
                     : "bg-white/5 border-white/10 hover:border-primary/50 hover:bg-primary/5"
                 } ${activeActionId && activeActionId !== "calc_velocity" ? "opacity-50 cursor-not-allowed" : ""}`}
               >
-                <span className="material-symbols-outlined text-primary text-xl">
-                  speed
-                </span>
+                <Gauge className="text-primary size-5" />
                 <span
                   className={`text-sm font-medium font-sans ${activeActionId === "calc_velocity" ? "text-white" : "text-slate-300 group-hover:text-white"}`}
                 >
@@ -202,9 +204,7 @@ const Playground = () => {
                     : "bg-white/5 border-white/10 hover:border-primary/50 hover:bg-primary/5"
                 } ${activeActionId && activeActionId !== "gen_manifest" ? "opacity-50 cursor-not-allowed" : ""}`}
               >
-                <span className="material-symbols-outlined text-primary text-xl">
-                  terminal
-                </span>
+                <Terminal className="text-primary size-5" />
                 <span
                   className={`text-sm font-medium font-sans ${activeActionId === "gen_manifest" ? "text-white" : "text-slate-300 group-hover:text-white"}`}
                 >
@@ -288,9 +288,7 @@ const Playground = () => {
                             {task.ticketId}
                           </span>
                           {task.status === "processing" ? (
-                            <span className="material-symbols-outlined text-[10px] text-primary animate-spin">
-                              refresh
-                            </span>
+                            <Loader2 className="size-3 text-primary animate-spin" />
                           ) : (
                             <span className="size-3.5 rounded-full border border-white/10"></span>
                           )}
@@ -345,9 +343,7 @@ const Playground = () => {
                           >
                             {task.ticketId}
                           </span>
-                          <span className="material-symbols-outlined text-primary text-[16px] font-bold">
-                            check_circle
-                          </span>
+                          <CheckCircle2 className="text-primary size-4" />
                         </div>
                       </motion.div>
                     ))}

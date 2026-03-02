@@ -1,20 +1,12 @@
 import React from "react";
+import { Boxes } from "lucide-react";
 
 const Header = () => {
   return (
-    <header className="flex items-center gap-4 justify-between px-4 py-4 lg:px-8 max-w-5xl mx-auto mt-6 border border-white/10 rounded-2xl sticky top-6 bg-background-dark/80 backdrop-blur-sm z-50">
+    <header className="flex items-center gap-4 justify-between px-4 py-4 lg:px-8 max-w-5xl mx-auto mt-6 border border-white/10 rounded-2xl sticky top-6 bg-background-dark/80 backdrop-blur-xs z-50">
       <div className="flex items-center gap-2">
-        <div className="size-6 text-primary">
-          <svg
-            fill="none"
-            viewBox="0 0 48 48"
-            xmlns="http://www.w3.org/2000/svg"
-          >
-            <path
-              d="M4 4H17.3334V17.3334H30.6666V30.6666H44V44H4V4Z"
-              fill="currentColor"
-            ></path>
-          </svg>
+        <div className="text-primary">
+          <Boxes className="size-6" />
         </div>
         <h2 className="text-white text-xl font-bold tracking-tighter uppercase font-display">
           System
