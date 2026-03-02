@@ -33,7 +33,7 @@ const Logos = () => {
             {logos.map((logo, idx) => (
               <div
                 key={idx}
-                className="w-48 h-24 md:w-64 md:h-32 border-l border-y border-white/5 flex items-center justify-center hover:bg-white/5 transition-colors group cursor-default"
+                className="w-48 h-24 md:w-64 md:h-32 border-l border-y gradient-border-logo flex items-center justify-center hover:bg-white/5 transition-colors group cursor-default"
               >
                 <span className="text-xl font-bold tracking-tighter text-white/50 group-hover:text-white transition-colors font-display">
                   {logo}
@@ -45,7 +45,7 @@ const Logos = () => {
             {logos.map((logo, idx) => (
               <div
                 key={`dup-${idx}`}
-                className="w-48 h-24 md:w-64 md:h-32 border-l border-y border-white/5 flex items-center justify-center hover:bg-white/5 transition-colors group cursor-default"
+                className="w-48 h-24 md:w-64 md:h-32 border-l border-y gradient-border-logo flex items-center justify-center hover:bg-white/5 transition-colors group cursor-default"
               >
                 <span className="text-xl font-bold tracking-tighter text-white/50 group-hover:text-white transition-colors font-display">
                   {logo}
@@ -61,7 +61,7 @@ const Logos = () => {
             {[...logos].reverse().map((logo, idx) => (
               <div
                 key={`rev-${idx}`}
-                className="w-48 h-24 md:w-64 md:h-32 border-l border-b border-white/5 flex items-center justify-center hover:bg-white/5 transition-colors group cursor-default"
+                className="w-48 h-24 md:w-64 md:h-32 border-l border-b gradient-border-logo flex items-center justify-center hover:bg-white/5 transition-colors group cursor-default"
               >
                 <span className="text-xl font-bold tracking-tighter text-white/50 group-hover:text-white transition-colors font-display">
                   {logo}
@@ -73,7 +73,7 @@ const Logos = () => {
             {[...logos].reverse().map((logo, idx) => (
               <div
                 key={`rev-dup-${idx}`}
-                className="w-48 h-24 md:w-64 md:h-32 border-l border-b border-white/5 flex items-center justify-center hover:bg-white/5 transition-colors group cursor-default"
+                className="w-48 h-24 md:w-64 md:h-32 border-l border-b gradient-border-logo flex items-center justify-center hover:bg-white/5 transition-colors group cursor-default"
               >
                 <span className="text-xl font-bold tracking-tighter text-white/50 group-hover:text-white transition-colors font-display">
                   {logo}

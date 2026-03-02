@@ -9,10 +9,9 @@ const Features = () => {
             <div className="relative rounded-xl overflow-hidden border border-white/10 group aspect-video">
               <img
                 alt="System Interface"
-                className="w-full h-full object-cover grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-700"
+                className="w-full h-full object-cover transition-all duration-700"
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOL9SSoI4LFg1NTxHlqrmCRqjuXajbSD_hfCsWquK99V--j-3AL3D0sqeFHsCf5Z42lPJMbuvFhGSuu9r9jrsrPfNFSI0N7sNvNmMmY6PUrknRxZkqH9UJidM7H8UjWxKe6eLepStAyHQASFYDimXEBE74IGucaSo7sAxQySaudcmMyLuFbGuoRYHSfhlHCu6NX5B-pGcBJad77aKEAccU55jlKRsDMNDpwM773JTgYgGyO-wI2ES8lFQsIBQKONl3yCFNurggq-k"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent"></div>
             </div>
           </div>
           <div className="order-1 lg:order-2 flex flex-col gap-6">

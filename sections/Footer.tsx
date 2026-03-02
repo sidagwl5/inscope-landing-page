@@ -3,8 +3,10 @@ import React from "react";
 const Footer = () => {
   return (
     <footer className="border-t border-white/5 py-24 px-4 lg:px-20 bg-surface/20">
-      <div className="max-w-7xl mx-auto grid grid-cols-2 lg:grid-cols-5 gap-12">
-        <div className="col-span-2 flex flex-col gap-6">
+      {/* Main Links Area - Centered Grid */}
+      <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between gap-12 lg:gap-24 relative z-10 w-full">
+        {/* Brand/Logo Column */}
+        <div className="flex flex-col gap-6 md:w-1/3">
           <div className="flex items-center gap-2">
             <div className="size-5 text-primary">
               <svg
@@ -27,79 +29,89 @@ const Footer = () => {
             engineering teams.
           </p>
         </div>
-        <div className="flex flex-col gap-4 font-sans">
-          <h5 className="text-white text-sm font-bold uppercase tracking-widest font-display">
-            Product
-          </h5>
-          <a
-            className="text-slate-500 hover:text-primary text-sm transition-colors font-medium"
-            href="#"
-          >
-            Features
-          </a>
-          <a
-            className="text-slate-500 hover:text-primary text-sm transition-colors font-medium"
-            href="#"
-          >
-            Pricing
-          </a>
-          <a
-            className="text-slate-500 hover:text-primary text-sm transition-colors font-medium"
-            href="#"
-          >
-            Integrations
-          </a>
-        </div>
-        <div className="flex flex-col gap-4 font-sans">
-          <h5 className="text-white text-sm font-bold uppercase tracking-widest font-display">
-            Company
-          </h5>
-          <a
-            className="text-slate-500 hover:text-primary text-sm transition-colors font-medium"
-            href="#"
-          >
-            About
-          </a>
-          <a
-            className="text-slate-500 hover:text-primary text-sm transition-colors font-medium"
-            href="#"
-          >
-            Blog
-          </a>
-          <a
-            className="text-slate-500 hover:text-primary text-sm transition-colors font-medium"
-            href="#"
-          >
-            Careers
-          </a>
-        </div>
-        <div className="flex flex-col gap-4 font-sans">
-          <h5 className="text-white text-sm font-bold uppercase tracking-widest font-display">
-            Connect
-          </h5>
-          <a
-            className="text-slate-500 hover:text-primary text-sm transition-colors font-medium"
-            href="#"
-          >
-            Twitter
-          </a>
-          <a
-            className="text-slate-500 hover:text-primary text-sm transition-colors font-medium"
-            href="#"
-          >
-            GitHub
-          </a>
-          <a
-            className="text-slate-500 hover:text-primary text-sm transition-colors font-medium"
-            href="#"
-          >
-            LinkedIn
-          </a>
+
+        {/* Navigation Links Columns */}
+        <div className="flex flex-wrap md:flex-nowrap gap-12 lg:gap-24 justify-between md:justify-end w-full md:w-2/3">
+          <div className="flex flex-col gap-4 font-sans min-w-[120px]">
+            <h5 className="text-white text-sm font-bold uppercase tracking-widest font-display">
+              Product
+            </h5>
+            <a
+              className="text-slate-500 hover:text-primary text-sm transition-colors font-medium"
+              href="#"
+            >
+              Features
+            </a>
+            <a
+              className="text-slate-500 hover:text-primary text-sm transition-colors font-medium"
+              href="#"
+            >
+              Pricing
+            </a>
+            <a
+              className="text-slate-500 hover:text-primary text-sm transition-colors font-medium"
+              href="#"
+            >
+              Integrations
+            </a>
+          </div>
+
+          <div className="flex flex-col gap-4 font-sans min-w-[120px]">
+            <h5 className="text-white text-sm font-bold uppercase tracking-widest font-display">
+              Company
+            </h5>
+            <a
+              className="text-slate-500 hover:text-primary text-sm transition-colors font-medium"
+              href="#"
+            >
+              About
+            </a>
+            <a
+              className="text-slate-500 hover:text-primary text-sm transition-colors font-medium"
+              href="#"
+            >
+              Blog
+            </a>
+            <a
+              className="text-slate-500 hover:text-primary text-sm transition-colors font-medium"
+              href="#"
+            >
+              Careers
+            </a>
+          </div>
+
+          <div className="flex flex-col gap-4 font-sans min-w-[120px]">
+            <h5 className="text-white text-sm font-bold uppercase tracking-widest font-display">
+              Connect
+            </h5>
+            <a
+              className="text-slate-500 hover:text-primary text-sm transition-colors font-medium"
+              href="#"
+            >
+              Twitter
+            </a>
+            <a
+              className="text-slate-500 hover:text-primary text-sm transition-colors font-medium"
+              href="#"
+            >
+              GitHub
+            </a>
+            <a
+              className="text-slate-500 hover:text-primary text-sm transition-colors font-medium"
+              href="#"
+            >
+              LinkedIn
+            </a>
+          </div>
         </div>
       </div>
-      <div className="max-w-[1080px] mx-auto mt-16 pt-8 border-t border-white/5 flex justify-between items-center text-slate-600 text-xs font-sans">
-        <p>© 2024 System AI Infrastructure. All rights reserved.</p>
-        <div className="flex gap-6">
+
+      {/* Bottom Legal Bar */}
+      <div className="max-w-7xl mx-auto w-full mt-16 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4 text-slate-600 text-xs font-sans relative z-10">
+        <p className="text-center md:text-left">
+          © 2024 System AI Infrastructure. All rights reserved.
+        </p>
+        <div className="flex gap-6 justify-center">
           <a className="hover:text-slate-400 font-medium" href="#">
             Privacy policy
           </a>

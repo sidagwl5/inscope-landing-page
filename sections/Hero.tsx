@@ -36,12 +36,12 @@ const Hero = () => {
   };
 
   return (
-    <section className="py-20 lg:py-32 px-4 lg:px-20 overflow-hidden relative">
+    <section className="pt-12 pb-20 lg:pt-20 lg:pb-32 px-4 lg:px-20 overflow-hidden relative">
       <MeteorShower />
       {/* Top subtle fade gradient to blend with header */}
       <div className="absolute top-0 inset-x-0 h-32 bg-gradient-to-b from-background-dark to-transparent z-10 pointer-events-none"></div>
 
-      <div className="max-w-7xl mx-auto flex flex-col items-center gap-16 relative z-10">
+      <div className="max-w-7xl mx-auto flex flex-col items-center relative z-20">
         <motion.div
           className="w-full flex flex-col items-center text-center gap-8"
           variants={containerVariants}
@@ -103,13 +103,15 @@ const Hero = () => {
                 y: 0,
                 transformOrigin: "top",
               }}
-              className="rounded-xl border border-white/10 bg-surface/80 p-1 md:p-3 overflow-hidden shadow-2xl relative aspect-4-3"
+              // Removed aspect-4-3 to allow custom height, added specific h to define crop window
+              className="rounded-xl border border-white/10 bg-surface/80 p-1 md:p-3 overflow-hidden shadow-2xl relative w-full h-[300px] md:h-[500px] lg:h-[650px]"
             >
               <Image
                 src="/hero-dashboard.png"
                 alt="System Dashboard Mockup"
                 fill
-                className="object-cover rounded-lg"
+                // use object-cover and push the image UP to hide the top gradient/space
+                className="object-cover object-[center_20%] md:object-[center_15%] rounded-lg"
                 priority
               />
             </motion.div>
