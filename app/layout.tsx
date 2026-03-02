@@ -13,6 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 import SmoothScroll from "./components/SmoothScroll";
+import ProgressiveBlur from "../components/ProgressiveBlur";
 
 export default function RootLayout({
   children,
@@ -31,8 +32,9 @@ export default function RootLayout({
           rel="stylesheet"
         />
       </head>
-      <body className="antialiased">
+      <body className="antialiased relative">
         <SmoothScroll>{children}</SmoothScroll>
+        <ProgressiveBlur />
       </body>
     </html>
   );

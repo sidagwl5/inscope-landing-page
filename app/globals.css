@@ -109,6 +109,28 @@
     background: rgba(255, 255, 255, 0.1);
     border-radius: 2px;
   }
+
+  .progressive-blur {
+    /* 
+      Creates a progressive blur effect using stacked elements with different blur intensities and masks.
+      Since true progressive backdrop-blur isn't natively supported in CSS yet, we simulate it
+      by creating a smooth fade-out mask on a static blurred element.
+    */
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    mask-image: linear-gradient(
+      to bottom,
+      transparent 0%,
+      black 40%,
+      black 100%
+    );
+    -webkit-mask-image: linear-gradient(
+      to bottom,
+      transparent 0%,
+      black 40%,
+      black 100%
+    );
+  }
 }
 
 body {
