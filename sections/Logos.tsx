@@ -15,7 +15,7 @@ const Logos = () => {
 
   return (
     <section className="py-16 lg:py-32 bg-background-dark">
-      <div className="max-w-7xl mx-auto px-6 lg:px-20">
+      <div className="max-w-7xl mx-auto px-4 lg:px-20">
         <div className="flex flex-col gap-4 mb-16 text-center relative z-10">
           <h2 className="text-primary font-bold tracking-[0.3em] uppercase text-sm font-sans">
             PARTNERS

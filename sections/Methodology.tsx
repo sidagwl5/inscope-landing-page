@@ -85,7 +85,7 @@ const RoadmappingSVG = () => {
   const cx = 200;
   return (
     <svg
-      className="absolute inset-0 w-full h-full pointer-events-none opacity-90"
+      className="absolute inset-0 w-full h-full pointer-events-none opacity-90 origin-top scale-75 md:scale-100 md:origin-center -translate-y-4 md:translate-y-0"
       viewBox="0 0 400 300"
       preserveAspectRatio="xMidYMid slice"
     >
@@ -196,7 +196,7 @@ const RoadmappingSVG = () => {
 const VelocitySVG = () => {
   return (
     <svg
-      className="absolute inset-0 w-full h-full pointer-events-none opacity-80"
+      className="absolute inset-0 w-full h-full pointer-events-none opacity-80 origin-top scale-[0.7] md:scale-100 md:origin-center -translate-y-4 md:-translate-y-12"
       viewBox="0 0 400 300"
       preserveAspectRatio="xMidYMid slice"
     >
@@ -364,7 +364,7 @@ const DeveloperSVG = () => {
   const steps = 8;
   return (
     <svg
-      className="absolute inset-0 w-full h-full pointer-events-none opacity-80"
+      className="absolute inset-0 w-full h-full pointer-events-none opacity-80 origin-top scale-[0.65] md:scale-100 md:origin-center translate-y-2 md:translate-y-0"
       viewBox="0 0 400 300"
       preserveAspectRatio="xMidYMid slice"
     >
@@ -505,7 +505,7 @@ const KeyboardSVG = () => {
 
   return (
     <svg
-      className="absolute inset-0 w-full h-full pointer-events-none opacity-80"
+      className="absolute inset-0 w-full h-full pointer-events-none opacity-80 origin-top scale-[0.6] md:scale-100 md:origin-center -translate-y-4 md:translate-y-0"
       viewBox="0 0 1200 300"
       preserveAspectRatio="xMidYMid slice"
     >
@@ -516,7 +516,7 @@ const KeyboardSVG = () => {
 
 const Methodology = () => {
   return (
-    <section className="py-16 lg:py-32 px-6 lg:px-20 bg-background-dark">
+    <section className="py-16 lg:py-32 px-4 lg:px-20 bg-background-dark">
       <div className="max-w-7xl mx-auto">
         <div className="flex flex-col gap-4 mb-20 text-center relative z-10">
           <h2 className="text-primary font-bold tracking-widest uppercase text-sm font-sans">
@@ -527,16 +527,16 @@ const Methodology = () => {
           </h3>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-[280px]">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-[350px] md:auto-rows-[280px]">
           {/* Roadmapping Card */}
           <div className="bento-card md:col-span-2 md:row-span-2 relative overflow-hidden bg-[#05050A]">
             <RoadmappingSVG />
             <div className="absolute inset-0 bg-gradient-to-t from-[#05050A] via-[#05050A]/20 to-transparent pointer-events-none z-0"></div>
-            <div className="relative h-full p-6 lg:p-12 flex flex-col justify-end z-10">
+            <div className="relative h-full p-4 sm:p-6 lg:p-8 flex flex-col justify-end z-10">
               <h4 className="text-white high-impact-heading text-2xl mb-2">
                 Built for purpose
               </h4>
-              <p className="text-slate-500 text-base font-normal font-sans leading-relaxed max-w-sm">
+              <p className="text-slate-400 text-base font-normal font-sans leading-relaxed max-w-sm">
                 Automated backlog grooming and prioritization powered by neural
                 task clustering. System intelligence that adapts to your
                 team&apos;s unique velocity.
@@ -548,12 +548,13 @@ const Methodology = () => {
           <div className="bento-card relative overflow-hidden bg-[#05050A]">
             <VelocitySVG />
             <div className="absolute inset-0 bg-gradient-to-t from-[#05050A] via-[#05050A]/20 to-transparent pointer-events-none z-0"></div>
-            <div className="relative h-full p-8 flex flex-col justify-end z-10">
+            <div className="relative h-full p-4 sm:p-6 lg:p-8 flex flex-col justify-end z-10">
               <h4 className="text-white high-impact-heading text-2xl mb-2">
                 Powered by AI agents
               </h4>
-              <p className="text-slate-500 text-base font-normal font-sans">
-                Real-time throughput metrics & analytics updated every second.
+              <p className="text-slate-400 text-base font-normal font-sans">
+                Real-time throughput metrics and advanced analytics, updated
+                every second for total operational visibility.
               </p>
             </div>
           </div>
@@ -562,26 +563,27 @@ const Methodology = () => {
           <div className="bento-card relative overflow-hidden bg-[#05050A]">
             <DeveloperSVG />
             <div className="absolute inset-0 bg-gradient-to-t from-[#05050A] via-[#05050A]/40 to-transparent pointer-events-none z-0"></div>
-            <div className="relative h-full p-8 flex flex-col justify-end z-10">
+            <div className="relative h-full p-4 sm:p-6 lg:p-8 flex flex-col justify-end z-10">
               <h4 className="text-white high-impact-heading text-2xl mb-2">
                 Designed for speed
               </h4>
-              <p className="text-slate-500 text-base font-normal font-sans">
-                Deep integration with your CLI and local development workflows.
+              <p className="text-slate-400 text-base font-normal font-sans">
+                Deep CLI and local workflow integration to accelerate
+                engineering velocity and streamline management.
               </p>
             </div>
           </div>
 
           {/* Keyboard Interface Card */}
-          <div className="bento-card md:col-span-3 h-64 relative overflow-hidden bg-[#05050A]">
+          <div className="bento-card md:col-span-3 relative overflow-hidden bg-[#05050A]">
             <KeyboardSVG />
             <div className="absolute inset-0 bg-gradient-to-t from-[#05050A] via-[#05050A]/60 to-[#05050A]/10 pointer-events-none z-0"></div>
             <div className="absolute inset-0 bg-gradient-to-r from-[#05050A] via-transparent to-[#05050A] pointer-events-none z-0"></div>
-            <div className="relative h-full p-6 lg:p-12 flex flex-col justify-center max-w-2xl z-10">
+            <div className="relative h-full p-4 sm:p-6 lg:p-8 flex flex-col justify-end z-10">
               <h4 className="text-white high-impact-heading text-2xl mb-2">
                 Keyboard native interface
               </h4>
-              <p className="text-slate-500 text-base font-normal font-sans leading-relaxed max-w-sm">
+              <p className="text-slate-400 text-base font-normal font-sans max-w-xl">
                 A command-first interface designed for power users. Navigate the
                 entire development lifecycle without ever lifting your hands
                 from the keys. Optimized for low-latency interactions.

@@ -29,7 +29,7 @@ const FAQ = () => {
   };
 
   return (
-    <section className="py-16 lg:py-32 px-6 lg:px-20 bg-background-dark">
+    <section className="py-16 lg:py-32 px-4 lg:px-20 bg-background-dark">
       <div className="max-w-7xl mx-auto">
         <div className="flex flex-col gap-4 mb-10 md:mb-20 text-center relative z-10">
           <h2 className="text-primary font-bold tracking-[0.3em] uppercase text-sm font-sans">
@@ -65,7 +65,7 @@ const FAQ = () => {
                     <motion.span
                       animate={{ rotate: isOpen ? 180 : 0 }}
                       transition={{ duration: 0.3, ease: "easeInOut" }}
-                      className="material-symbols-outlined text-2xl"
+                      className="material-symbols-outlined !text-[20px] md:!text-2xl"
                     >
                       {isOpen ? "remove" : "add"}
                     </motion.span>

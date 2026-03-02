@@ -2,7 +2,7 @@ import React from "react";
 
 const Header = () => {
   return (
-    <header className="flex items-center gap-4 justify-between px-6 py-4 lg:px-8 max-w-5xl mx-auto mt-6 border border-white/10 rounded-2xl sticky top-6 bg-background-dark/80 backdrop-blur-sm z-50">
+    <header className="flex items-center gap-4 justify-between px-4 py-4 lg:px-8 max-w-5xl mx-auto mt-6 border border-white/10 rounded-2xl sticky top-6 bg-background-dark/80 backdrop-blur-sm z-50">
       <div className="flex items-center gap-2">
         <div className="size-6 text-primary">
           <svg

@@ -72,7 +72,7 @@ const Testimonials = () => {
   };
 
   return (
-    <section className="py-16 lg:py-32 px-6 lg:px-20 bg-background-dark relative overflow-hidden">
+    <section className="py-16 lg:py-32 px-4 lg:px-20 bg-background-dark relative overflow-hidden">
       <div className="max-w-7xl mx-auto relative z-10 w-full">
         <div className="flex flex-col gap-4 text-center mb-10 md:mb-16 z-10 w-full relative">
           <h2 className="text-primary font-bold tracking-[0.3em] uppercase text-sm font-sans">
