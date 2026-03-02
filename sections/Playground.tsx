@@ -101,11 +101,11 @@ const Playground = () => {
   return (
     <section className="py-20 lg:py-32 px-4 lg:px-20 bg-background-dark overflow-hidden">
       <div className="max-w-7xl mx-auto">
-        <div className="flex flex-col gap-4 mb-12 md:mb-20 text-center relative z-10">
-          <h2 className="text-primary font-bold tracking-widest uppercase text-sm font-sans flex items-center justify-center gap-2">
+        <div className="flex flex-col gap-4 mb-8 md:mb-16 text-center relative z-10">
+          <h2 className="text-primary font-bold tracking-widest uppercase text-xs sm:text-sm font-sans flex items-center justify-center gap-2">
             EXPERIENCE THE AGENT ENGINE
           </h2>
-          <h3 className="text-white high-impact-heading text-3xl md:text-4xl lg:text-5xl leading-[1.1] max-w-3xl mx-auto">
+          <h3 className="text-white high-impact-heading text-2xl sm:text-3xl md:text-4xl lg:text-5xl leading-[1.1] max-w-3xl mx-auto">
             Playground with Visual Task Contrast
           </h3>
         </div>
@@ -113,9 +113,9 @@ const Playground = () => {
           {/* Subtle glowing background aura behind the playground */}
           <div className="absolute top-1/2 left-1/2 w-[800px] h-[800px] bg-primary/10 rounded-full blur-[120px] -translate-x-1/2 -translate-y-1/2 -z-10 opacity-60 pointer-events-none transition-all duration-1000"></div>
 
-          <div className="grid grid-cols-1 xl:grid-cols-12 gap-8 lg:gap-12 items-stretch min-h-[500px] relative z-10">
+          <div className="grid grid-cols-1 xl:grid-cols-12 gap-6 lg:gap-12 items-stretch min-h-[500px] relative z-10">
             {/* LEFT SIDE - CONTROLS */}
-            <div className="xl:col-span-5 flex flex-col gap-8">
+            <div className="xl:col-span-5 flex flex-col gap-6 lg:gap-8">
               <div className="flex flex-col gap-3">
                 <span className="text-primary text-xs font-bold uppercase tracking-widest font-sans flex items-center gap-2">
                   <span className="relative flex h-2.5 w-2.5">
@@ -124,7 +124,7 @@ const Playground = () => {
                   </span>
                   System Controls
                 </span>
-                <h4 className="text-white text-3xl lg:text-4xl font-display font-semibold">
+                <h4 className="text-white text-xl sm:text-3xl lg:text-4xl font-display font-semibold">
                   Initiate AI Agents
                 </h4>
                 <p className="text-slate-400 text-sm font-sans mb-2 font-normal leading-relaxed max-w-sm">

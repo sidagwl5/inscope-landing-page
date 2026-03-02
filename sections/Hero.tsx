@@ -44,7 +44,7 @@ const Hero = () => {
 
       <div className="max-w-7xl mx-auto flex flex-col items-center relative z-20">
         <motion.div
-          className="w-full flex flex-col items-center text-center gap-8"
+          className="w-full flex flex-col items-center text-center gap-6 md:gap-8"
           variants={containerVariants}
           initial="hidden"
           animate="visible"
@@ -61,7 +61,7 @@ const Hero = () => {
           </motion.div>
           <motion.h1
             variants={itemVariants}
-            className="text-white high-impact-heading text-[34px] md:text-5xl lg:text-7xl leading-[1.05] max-w-5xl"
+            className="text-white high-impact-heading text-3xl sm:text-4xl md:text-5xl lg:text-7xl leading-[1.05] max-w-5xl"
           >
             The product development system for teams and agents
           </motion.h1>

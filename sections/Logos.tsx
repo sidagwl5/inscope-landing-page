@@ -16,11 +16,11 @@ const Logos = () => {
   return (
     <section className="py-20 lg:py-32 bg-background-dark">
       <div className="max-w-7xl mx-auto px-4 lg:px-20">
-        <div className="flex flex-col gap-4 mb-12 md:mb-16 text-center relative z-10">
-          <h2 className="text-primary font-bold tracking-[0.3em] uppercase text-sm font-sans">
+        <div className="flex flex-col gap-4 mb-8 md:mb-16 text-center relative z-10">
+          <h2 className="text-primary font-bold tracking-[0.3em] uppercase text-xs sm:text-sm font-sans">
             PARTNERS
           </h2>
-          <h3 className="text-white high-impact-heading text-3xl md:text-4xl lg:text-5xl leading-[1.1] max-w-3xl mx-auto">
+          <h3 className="text-white high-impact-heading text-2xl sm:text-3xl md:text-4xl lg:text-5xl leading-[1.1] max-w-3xl mx-auto">
             Trusted by high-growth engineering teams
           </h3>
         </div>

@@ -75,11 +75,11 @@ const Testimonials = () => {
   return (
     <section className="py-20 lg:py-32 px-4 lg:px-20 bg-background-dark relative overflow-hidden">
       <div className="max-w-7xl mx-auto relative z-10 w-full">
-        <div className="flex flex-col gap-4 text-center mb-12 md:mb-16 z-10 w-full relative">
-          <h2 className="text-primary font-bold tracking-[0.3em] uppercase text-sm font-sans">
+        <div className="flex flex-col gap-4 text-center mb-8 md:mb-16 z-10 w-full relative">
+          <h2 className="text-primary font-bold tracking-[0.3em] uppercase text-xs sm:text-sm font-sans">
             TESTIMONIALS
           </h2>
-          <h3 className="text-white high-impact-heading text-3xl md:text-4xl lg:text-5xl leading-[1.1] max-w-3xl mx-auto">
+          <h3 className="text-white high-impact-heading text-xl sm:text-2xl md:text-3xl lg:text-4xl leading-[1.1] max-w-3xl mx-auto">
             Don&apos;t just take our word for it.
           </h3>
         </div>

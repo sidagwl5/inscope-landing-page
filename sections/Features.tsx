@@ -5,30 +5,30 @@ const Features = () => {
   return (
     <section className="py-20 lg:py-32 px-4 lg:px-20 overflow-hidden relative">
       <div className="max-w-7xl mx-auto">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-0 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-0 items-center">
           {/* Text Content Area */}
-          <div className="flex flex-col gap-8 lg:pr-12">
+          <div className="flex flex-col gap-6 lg:gap-8 lg:pr-12">
             <div className="flex flex-col gap-4">
-              <h2 className="text-primary font-bold tracking-[0.3em] uppercase text-sm font-sans flex items-center gap-2">
+              <h2 className="text-primary font-bold tracking-[0.3em] uppercase text-xs sm:text-sm font-sans flex items-center gap-2">
                 <span className="w-8 h-[1px] bg-primary"></span>
                 Core Capabilities
               </h2>
-              <h3 className="text-white high-impact-heading text-3xl md:text-4xl lg:text-5xl leading-[1.1]">
+              <h3 className="text-white high-impact-heading text-2xl sm:text-3xl md:text-4xl lg:text-5xl leading-[1.1]">
                 Master the flow of information.
               </h3>
             </div>
-            <p className="text-slate-400 text-lg font-normal leading-relaxed font-sans max-w-lg">
+            <p className="text-slate-400 text-base sm:text-lg font-normal leading-relaxed font-sans max-w-lg">
               Linearity is the enemy of progress. Our system uses
               multi-dimensional graphs to map dependencies, ensuring your team
               sees the full picture before writing a single line of code.
             </p>
 
-            <ul className="flex flex-col gap-5 mt-4 font-sans max-w-md">
+            <ul className="flex flex-col gap-4 sm:gap-5 mt-2 sm:mt-4 font-sans max-w-md">
               <li className="flex items-start gap-4">
                 <div className="flex-shrink-0 size-7 rounded-full bg-primary/20 flex items-center justify-center border border-primary/30 mt-0.5">
                   <Check className="size-[14px] text-primary" strokeWidth={3} />
                 </div>
-                <span className="text-slate-200 font-medium leading-relaxed">
+                <span className="text-slate-200 text-sm md:text-base font-medium leading-relaxed">
                   Real-time dependency mapping across all active repositories
                 </span>
               </li>
@@ -36,7 +36,7 @@ const Features = () => {
                 <div className="flex-shrink-0 size-7 rounded-full bg-primary/20 flex items-center justify-center border border-primary/30 mt-0.5">
                   <Check className="size-[14px] text-primary" strokeWidth={3} />
                 </div>
-                <span className="text-slate-200 font-medium leading-relaxed">
+                <span className="text-slate-200 text-sm md:text-base font-medium leading-relaxed">
                   Automated sprint balancing based on historical team velocity
                 </span>
               </li>
@@ -44,7 +44,7 @@ const Features = () => {
                 <div className="flex-shrink-0 size-7 rounded-full bg-primary/20 flex items-center justify-center border border-primary/30 mt-0.5">
                   <Check className="size-[14px] text-primary" strokeWidth={3} />
                 </div>
-                <span className="text-slate-200 font-medium leading-relaxed">
+                <span className="text-slate-200 text-sm md:text-base font-medium leading-relaxed">
                   Git-native integration flows with instant rollback support
                 </span>
               </li>
