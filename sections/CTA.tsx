@@ -1,6 +1,6 @@
 const CTA = () => {
   return (
-    <section className="py-16 lg:py-32 px-4 lg:px-20 bg-background-dark text-center">
+    <section className="py-20 lg:py-32 px-4 lg:px-20 bg-background-dark text-center">
       <div className="max-w-7xl mx-auto flex flex-col gap-6 md:gap-8">
         <div className="flex flex-col gap-4 text-center relative z-10">
           <h2 className="text-primary font-bold tracking-[0.3em] uppercase text-sm font-sans">

@@ -36,7 +36,7 @@ const Hero = () => {
   };
 
   return (
-    <section className="py-16 lg:py-32 px-4 lg:px-20 overflow-hidden relative">
+    <section className="py-20 lg:py-32 px-4 lg:px-20 overflow-hidden relative">
       <MeteorShower />
       {/* Top subtle fade gradient to blend with header */}
       <div className="absolute top-0 inset-x-0 h-32 bg-gradient-to-b from-background-dark to-transparent z-10 pointer-events-none"></div>

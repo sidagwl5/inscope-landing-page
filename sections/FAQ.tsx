@@ -29,9 +29,9 @@ const FAQ = () => {
   };
 
   return (
-    <section className="py-16 lg:py-32 px-4 lg:px-20 bg-background-dark">
+    <section className="py-20 lg:py-32 px-4 lg:px-20 bg-background-dark">
       <div className="max-w-7xl mx-auto">
-        <div className="flex flex-col gap-4 mb-10 md:mb-20 text-center relative z-10">
+        <div className="flex flex-col gap-4 mb-12 md:mb-20 text-center relative z-10">
           <h2 className="text-primary font-bold tracking-[0.3em] uppercase text-sm font-sans">
             SUPPORT & INQUIRIES
           </h2>
